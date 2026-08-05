@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💼 Portail des stages
+# 💼 Portail de stage
 
 **Plateforme de gestion des stages universitaires**
 
